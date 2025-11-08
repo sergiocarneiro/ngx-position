@@ -9,7 +9,7 @@
     "push": "npm publish && git add . && git commit -m $(node -pe 'JSON.parse(process.argv[1]).version' \"$(cat package.json)\") && git push"
   },
   "devDependencies": {
-    "@angular/core": "4.0.0",
+    "@angular/core": "10.2.5",
     "@angular/compiler": "4.0.0",
     "@angular/compiler-cli": "4.0.0",
     "chai": "3.5.0",
